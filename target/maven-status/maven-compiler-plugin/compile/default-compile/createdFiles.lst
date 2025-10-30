@@ -1,0 +1,4 @@
+com/stockanalysis/CustomSentimentPartitioner.class
+com/stockanalysis/SentimentWordMapper.class
+com/stockanalysis/StockSentimentAnalysis.class
+com/stockanalysis/TopWordsReducer.class
